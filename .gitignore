@@ -1,0 +1,3 @@
+dist/
+ssh_tunnel.log
+.git-credentials
